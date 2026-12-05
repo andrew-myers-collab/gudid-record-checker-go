@@ -1,0 +1,3 @@
+GUDID record diff: 14 records, 0 ERROR, 1 WARN
+09520000000011: DIF002 WARN brand_name: 'DEMO Probe' -> 'DEMO Probe Plus'; change may need a new DI; check the current GUDID guidance
+A999DEMO10011: DIF001 INFO catalog_number: changed 'DM-200-C' -> 'DM-200-C2'

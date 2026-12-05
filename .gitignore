@@ -1,0 +1,13 @@
+# Go build output
+/gudid-record-checker-go
+/gudid-record-checker-go.exe
+*.exe
+*.test
+*.out
+demo-output.txt
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

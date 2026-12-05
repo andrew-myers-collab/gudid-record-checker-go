@@ -1,0 +1,39 @@
+di,id,severity,field,message
+,GUD001,ERROR,device_description,required field is empty
+,GUD001,ERROR,issuing_agency,required field is empty
+,GUD001,ERROR,primary_di,required field is empty
+,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+09520000000011,GUD017,WARN,publish_date,publish_date 2026-11-30 is earlier than 2026-12-15
+09520000000011,GUD018,WARN,contact_email,value does not look like an email address
+09520000000028,GUD004,ERROR,publish_date,value '2026-02-30' is not a real YYYY-MM-DD date
+09520000000028,GUD004,ERROR,rx,value 'maybe' is not Y or N
+09520000000028,GUD009,ERROR,device_count,value '0' is not an integer >= 1
+09520000000035,GUD005,ERROR,gmdn_code,GMDN code must be 5 digits
+09520000000035,GUD005,ERROR,labeler_duns,DUNS must be 9 digits
+09520000000035,GUD005,ERROR,product_code,FDA product code must be 3 letters A-Z
+09520000000035,GUD011,ERROR,unit_of_use_di,unit_of_use_di equals primary_di
+09520000000035,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+09520000000035,PKG001,ERROR,package_di,package_di equals a primary DI
+09520000000042,GUD006,ERROR,distribution_end_date,end date is set while In Commercial Distribution
+09520000000042,GUD008,ERROR,sterilization_method,method is set while sterilize_before_use = N
+09520000000042,GUD013,ERROR,pi_donation_id,pi_donation_id = Y but hctp = N
+09520000000042,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+09520000000059,GUD012,ERROR,premarket_number,value 'P12345X' does not match K/P/DEN/H/BK/BP/BN + 6 digits
+09520000000059,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+09520000000066,GUD011,ERROR,unit_of_use_di,"GS1 check digit is 0, expected 6"
+09520000000066,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+09520000000073,GUD004,ERROR,issuing_agency,value 'UDI-X' is not in the allowed list
+09520000000073,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+19520000000019,PKG001,ERROR,package_di,"GS1 check digit is 9, expected 8"
+19520000000025,PKG001,ERROR,package_di,"issuing_agency 'XYZ' is not one of GS1, HIBCC, ICCBBA"
+19520000000025,PKG006,WARN,issuing_agency,package agency XYZ differs from contained DI agency GS1
+29520000000015,PKG003,ERROR,quantity,quantity 'abc' is not an integer >= 2
+A9999DEMO000001,GUD002,ERROR,primary_di,"ICCBBA DI must be exactly 16 characters A-Z/0-9, found 15 characters"
+A9999DEMO000001,GUD015,ERROR,dm_di,dm_di must be set and differ from primary_di when dm_di_different = Y
+A9999DEMO000001,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+A999DEMO10011,GUD001,ERROR,brand_name,required field is empty
+A999DEMO10011,GUD002,ERROR,hibcc_label_form,"HIBCC check character is Z, expected P"
+A999DEMO10011,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15
+A999DEMO10013,PKG006,WARN,issuing_agency,package agency HIBCC differs from contained DI agency GS1
+ABCDE,GUD002,ERROR,primary_di,"HIBCC DI must be 6 to 23 characters, found 5"
+ABCDE,GUD017,WARN,publish_date,publish_date 2026-12-01 is earlier than 2026-12-15

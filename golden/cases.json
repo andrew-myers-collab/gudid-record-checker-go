@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "name": "clean_check_json",
+      "args": [
+        "check",
+        "golden/inputs/devices_clean.csv",
+        "--today",
+        "2026-12-01",
+        "--format",
+        "json"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/clean_check_json.json"
+    },
+    {
+      "name": "clean_check_text",
+      "args": [
+        "check",
+        "golden/inputs/devices_clean.csv",
+        "--today",
+        "2026-12-01"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/clean_check_text.txt"
+    },
+    {
+      "name": "defects_check_json",
+      "args": [
+        "check",
+        "golden/inputs/devices.csv",
+        "--packages",
+        "golden/inputs/packages.csv",
+        "--format",
+        "json",
+        "--today",
+        "2026-12-01"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/defects_check_json.json"
+    },
+    {
+      "name": "defects_check_text",
+      "args": [
+        "check",
+        "golden/inputs/devices.csv",
+        "--packages",
+        "golden/inputs/packages.csv",
+        "--today",
+        "2026-12-01"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/defects_check_text.txt"
+    },
+    {
+      "name": "defects_check_csv",
+      "args": [
+        "--format",
+        "csv",
+        "check",
+        "golden/inputs/devices.csv",
+        "--today",
+        "2026-12-01"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/defects_check_csv.csv"
+    },
+    {
+      "name": "packages_text",
+      "args": [
+        "packages",
+        "golden/inputs/devices.csv",
+        "golden/inputs/packages.csv"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/packages_text.txt"
+    },
+    {
+      "name": "packages_json",
+      "args": [
+        "packages",
+        "golden/inputs/devices.csv",
+        "golden/inputs/packages.csv",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/packages_json.json"
+    },
+    {
+      "name": "diff_text",
+      "args": [
+        "diff",
+        "golden/inputs/devices.csv",
+        "golden/inputs/devices_v2.csv"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/diff_text.txt"
+    },
+    {
+      "name": "diff_json",
+      "args": [
+        "diff",
+        "golden/inputs/devices.csv",
+        "golden/inputs/devices_v2.csv",
+        "--format",
+        "json"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/diff_json.json"
+    },
+    {
+      "name": "edge_check_json",
+      "args": [
+        "check",
+        "golden/inputs/edge_devices.csv",
+        "--packages",
+        "golden/inputs/edge_packages.csv",
+        "--today",
+        "2026-12-15",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/edge_check_json.json"
+    },
+    {
+      "name": "edge_check_text",
+      "args": [
+        "--today",
+        "2026-12-15",
+        "check",
+        "golden/inputs/edge_devices.csv",
+        "--packages",
+        "golden/inputs/edge_packages.csv"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/edge_check_text.txt"
+    },
+    {
+      "name": "edge_check_csv",
+      "args": [
+        "check",
+        "golden/inputs/edge_devices.csv",
+        "--packages",
+        "golden/inputs/edge_packages.csv",
+        "--today",
+        "2026-12-15",
+        "--format",
+        "csv"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/edge_check_csv.csv"
+    },
+    {
+      "name": "edge_packages_text",
+      "args": [
+        "packages",
+        "golden/inputs/edge_devices.csv",
+        "golden/inputs/edge_packages.csv"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/edge_packages_text.txt"
+    },
+    {
+      "name": "edge_diff_json",
+      "args": [
+        "diff",
+        "golden/inputs/devices.csv",
+        "golden/inputs/edge_devices.csv",
+        "--format",
+        "json"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/edge_diff_json.json"
+    },
+    {
+      "name": "edge_diff_text",
+      "args": [
+        "diff",
+        "golden/inputs/devices.csv",
+        "golden/inputs/edge_devices.csv"
+      ],
+      "exit": 0,
+      "expected": "golden/expected/edge_diff_text.txt"
+    },
+    {
+      "name": "demo_text",
+      "args": [
+        "demo"
+      ],
+      "exit": 1,
+      "expected": "golden/expected/demo_text.txt"
+    }
+  ]
+}

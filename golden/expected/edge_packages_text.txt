@@ -1,0 +1,17 @@
+GUDID package check: 7 records, 4 ERROR, 2 WARN
+09520000000035: PKG001 ERROR package_di: package_di equals a primary DI
+19520000000019: PKG001 ERROR package_di: GS1 check digit is 9, expected 8
+19520000000025: PKG001 ERROR package_di: issuing_agency 'XYZ' is not one of GS1, HIBCC, ICCBBA
+19520000000025: PKG006 WARN issuing_agency: package agency XYZ differs from contained DI agency GS1
+29520000000015: PKG003 ERROR quantity: quantity 'abc' is not an integer >= 2
+A999DEMO10013: PKG006 WARN issuing_agency: package agency HIBCC differs from contained DI agency GS1
+Package tree 09520000000011
+  19520000000018  Box  x10  (10 units)
+    29520000000015  Case  xabc  (? units)
+      39520000000012  Pallet  x2  (? units)
+Package tree 09520000000028
+  A999DEMO10013  Box  x12  (12 units)
+Package tree 09520000000042
+  09520000000035  Box  x2  (2 units)
+  19520000000019  Box  x2  (2 units)
+  19520000000025  Box  x2  (2 units)

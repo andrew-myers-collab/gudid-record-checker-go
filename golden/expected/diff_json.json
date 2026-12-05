@@ -1,0 +1,25 @@
+{
+  "records": 14,
+  "findings": [
+    {
+      "di": "09520000000011",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Probe' -> 'DEMO Probe Plus'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "catalog_number",
+      "message": "changed 'DM-200-C' -> 'DM-200-C2'"
+    }
+  ],
+  "summary": {
+    "ERROR": 0,
+    "WARN": 1
+  },
+  "added": [],
+  "removed": []
+}

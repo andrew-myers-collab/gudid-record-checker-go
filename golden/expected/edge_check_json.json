@@ -1,0 +1,275 @@
+{
+  "records": 11,
+  "findings": [
+    {
+      "di": "",
+      "id": "GUD001",
+      "severity": "ERROR",
+      "field": "device_description",
+      "message": "required field is empty"
+    },
+    {
+      "di": "",
+      "id": "GUD001",
+      "severity": "ERROR",
+      "field": "issuing_agency",
+      "message": "required field is empty"
+    },
+    {
+      "di": "",
+      "id": "GUD001",
+      "severity": "ERROR",
+      "field": "primary_di",
+      "message": "required field is empty"
+    },
+    {
+      "di": "",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000011",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-11-30 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000011",
+      "id": "GUD018",
+      "severity": "WARN",
+      "field": "contact_email",
+      "message": "value does not look like an email address"
+    },
+    {
+      "di": "09520000000028",
+      "id": "GUD004",
+      "severity": "ERROR",
+      "field": "publish_date",
+      "message": "value '2026-02-30' is not a real YYYY-MM-DD date"
+    },
+    {
+      "di": "09520000000028",
+      "id": "GUD004",
+      "severity": "ERROR",
+      "field": "rx",
+      "message": "value 'maybe' is not Y or N"
+    },
+    {
+      "di": "09520000000028",
+      "id": "GUD009",
+      "severity": "ERROR",
+      "field": "device_count",
+      "message": "value '0' is not an integer >= 1"
+    },
+    {
+      "di": "09520000000035",
+      "id": "GUD005",
+      "severity": "ERROR",
+      "field": "gmdn_code",
+      "message": "GMDN code must be 5 digits"
+    },
+    {
+      "di": "09520000000035",
+      "id": "GUD005",
+      "severity": "ERROR",
+      "field": "labeler_duns",
+      "message": "DUNS must be 9 digits"
+    },
+    {
+      "di": "09520000000035",
+      "id": "GUD005",
+      "severity": "ERROR",
+      "field": "product_code",
+      "message": "FDA product code must be 3 letters A-Z"
+    },
+    {
+      "di": "09520000000035",
+      "id": "GUD011",
+      "severity": "ERROR",
+      "field": "unit_of_use_di",
+      "message": "unit_of_use_di equals primary_di"
+    },
+    {
+      "di": "09520000000035",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000035",
+      "id": "PKG001",
+      "severity": "ERROR",
+      "field": "package_di",
+      "message": "package_di equals a primary DI"
+    },
+    {
+      "di": "09520000000042",
+      "id": "GUD006",
+      "severity": "ERROR",
+      "field": "distribution_end_date",
+      "message": "end date is set while In Commercial Distribution"
+    },
+    {
+      "di": "09520000000042",
+      "id": "GUD008",
+      "severity": "ERROR",
+      "field": "sterilization_method",
+      "message": "method is set while sterilize_before_use = N"
+    },
+    {
+      "di": "09520000000042",
+      "id": "GUD013",
+      "severity": "ERROR",
+      "field": "pi_donation_id",
+      "message": "pi_donation_id = Y but hctp = N"
+    },
+    {
+      "di": "09520000000042",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000059",
+      "id": "GUD012",
+      "severity": "ERROR",
+      "field": "premarket_number",
+      "message": "value 'P12345X' does not match K/P/DEN/H/BK/BP/BN + 6 digits"
+    },
+    {
+      "di": "09520000000059",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000066",
+      "id": "GUD011",
+      "severity": "ERROR",
+      "field": "unit_of_use_di",
+      "message": "GS1 check digit is 0, expected 6"
+    },
+    {
+      "di": "09520000000066",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "09520000000073",
+      "id": "GUD004",
+      "severity": "ERROR",
+      "field": "issuing_agency",
+      "message": "value 'UDI-X' is not in the allowed list"
+    },
+    {
+      "di": "09520000000073",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "19520000000019",
+      "id": "PKG001",
+      "severity": "ERROR",
+      "field": "package_di",
+      "message": "GS1 check digit is 9, expected 8"
+    },
+    {
+      "di": "19520000000025",
+      "id": "PKG001",
+      "severity": "ERROR",
+      "field": "package_di",
+      "message": "issuing_agency 'XYZ' is not one of GS1, HIBCC, ICCBBA"
+    },
+    {
+      "di": "19520000000025",
+      "id": "PKG006",
+      "severity": "WARN",
+      "field": "issuing_agency",
+      "message": "package agency XYZ differs from contained DI agency GS1"
+    },
+    {
+      "di": "29520000000015",
+      "id": "PKG003",
+      "severity": "ERROR",
+      "field": "quantity",
+      "message": "quantity 'abc' is not an integer >= 2"
+    },
+    {
+      "di": "A9999DEMO000001",
+      "id": "GUD002",
+      "severity": "ERROR",
+      "field": "primary_di",
+      "message": "ICCBBA DI must be exactly 16 characters A-Z/0-9, found 15 characters"
+    },
+    {
+      "di": "A9999DEMO000001",
+      "id": "GUD015",
+      "severity": "ERROR",
+      "field": "dm_di",
+      "message": "dm_di must be set and differ from primary_di when dm_di_different = Y"
+    },
+    {
+      "di": "A9999DEMO000001",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "GUD001",
+      "severity": "ERROR",
+      "field": "brand_name",
+      "message": "required field is empty"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "GUD002",
+      "severity": "ERROR",
+      "field": "hibcc_label_form",
+      "message": "HIBCC check character is Z, expected P"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    },
+    {
+      "di": "A999DEMO10013",
+      "id": "PKG006",
+      "severity": "WARN",
+      "field": "issuing_agency",
+      "message": "package agency HIBCC differs from contained DI agency GS1"
+    },
+    {
+      "di": "ABCDE",
+      "id": "GUD002",
+      "severity": "ERROR",
+      "field": "primary_di",
+      "message": "HIBCC DI must be 6 to 23 characters, found 5"
+    },
+    {
+      "di": "ABCDE",
+      "id": "GUD017",
+      "severity": "WARN",
+      "field": "publish_date",
+      "message": "publish_date 2026-12-01 is earlier than 2026-12-15"
+    }
+  ],
+  "summary": {
+    "ERROR": 25,
+    "WARN": 13
+  }
+}

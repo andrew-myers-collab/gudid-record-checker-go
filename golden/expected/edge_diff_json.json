@@ -1,0 +1,213 @@
+{
+  "records": 11,
+  "findings": [
+    {
+      "di": "09520000000011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "contact_email",
+      "message": "changed 'labeling@example.com' -> 'no-at-sign'"
+    },
+    {
+      "di": "09520000000011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "publish_date",
+      "message": "changed '2026-12-01' -> '2026-11-30'"
+    },
+    {
+      "di": "09520000000011",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Probe' -> 'DEMO Edge 001'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000042",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "distribution_end_date",
+      "message": "changed '' -> '2027-01-01'"
+    },
+    {
+      "di": "09520000000042",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "pi_donation_id",
+      "message": "changed 'N' -> 'Y'"
+    },
+    {
+      "di": "09520000000042",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "sterilization_method",
+      "message": "changed '' -> 'Radiation'"
+    },
+    {
+      "di": "09520000000042",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' -> 'DEMO Edge 005'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000059",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "distribution_status",
+      "message": "changed 'Not in Commercial Distribution' -> 'In Commercial Distribution'"
+    },
+    {
+      "di": "09520000000059",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "premarket_number",
+      "message": "changed '' -> 'P12345X'"
+    },
+    {
+      "di": "09520000000059",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Device 006' -> 'DEMO Caf\u00e9 \"Ultra\", size M'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000059",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "version_model",
+      "message": "'DM-600' -> \"it's\"; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000066",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "rx",
+      "message": "changed 'N' -> 'Y'"
+    },
+    {
+      "di": "09520000000066",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "unit_of_use_di",
+      "message": "changed '' -> '09520000000060'"
+    },
+    {
+      "di": "09520000000066",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Device 007' -> 'DEMO Edge 007'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000066",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "device_count",
+      "message": "'1' -> '3'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "catalog_number",
+      "message": "changed 'DM-800-C' -> 'DM-1100-C'"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "device_description",
+      "message": "changed 'Synthetic demonstration device 008' -> 'Synthetic demonstration device 011'"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "sterilize_before_use",
+      "message": "changed 'Y' -> 'N'"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Device 008' -> 'DEMO Edge 011'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "issuing_agency",
+      "message": "'GS1' -> 'UDI-X'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "labeler_duns",
+      "message": "'000000008' -> '000000011'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "09520000000073",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "version_model",
+      "message": "'DM-800' -> 'DM-1100'; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "hibcc_label_form",
+      "message": "changed '+A999DEMO10011P' -> '+A999DEMO10011Z'"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "sterilization_method",
+      "message": "changed 'Moist Heat or Steam' -> ''"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF001",
+      "severity": "INFO",
+      "field": "sterilize_before_use",
+      "message": "changed 'Y' -> 'N'"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "brand_name",
+      "message": "'DEMO Tray' -> ''; change may need a new DI; check the current GUDID guidance"
+    },
+    {
+      "di": "A999DEMO10011",
+      "id": "DIF002",
+      "severity": "WARN",
+      "field": "sterile_packaged",
+      "message": "'N' -> 'Y'; change may need a new DI; check the current GUDID guidance"
+    }
+  ],
+  "summary": {
+    "ERROR": 0,
+    "WARN": 12
+  },
+  "added": [
+    "09520000000028",
+    "09520000000035",
+    "A9999DEMO000001",
+    "ABCDE"
+  ],
+  "removed": [
+    "09520000000036",
+    "09520000000080",
+    "09520000000097",
+    "09520000000103",
+    "09520000000110",
+    "09520000000134",
+    "A9999DEMO0000001"
+  ]
+}

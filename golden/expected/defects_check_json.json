@@ -1,0 +1,121 @@
+{
+  "records": 14,
+  "findings": [
+    {
+      "di": "09520000000011",
+      "id": "GUD016",
+      "severity": "ERROR",
+      "field": "primary_di",
+      "message": "duplicate primary_di; first seen in data row 1"
+    },
+    {
+      "di": "09520000000036",
+      "id": "GUD002",
+      "severity": "ERROR",
+      "field": "primary_di",
+      "message": "GS1 check digit is 6, expected 5"
+    },
+    {
+      "di": "09520000000042",
+      "id": "GUD003",
+      "severity": "ERROR",
+      "field": "brand_name",
+      "message": "length 81 is over the limit of 80"
+    },
+    {
+      "di": "09520000000059",
+      "id": "GUD006",
+      "severity": "ERROR",
+      "field": "distribution_end_date",
+      "message": "end date is required when Not in Commercial Distribution"
+    },
+    {
+      "di": "09520000000066",
+      "id": "GUD007",
+      "severity": "ERROR",
+      "field": "rx",
+      "message": "rx and otc are both N; at least one must be Y"
+    },
+    {
+      "di": "09520000000073",
+      "id": "GUD008",
+      "severity": "ERROR",
+      "field": "sterilization_method",
+      "message": "method is required when sterilize_before_use = Y"
+    },
+    {
+      "di": "09520000000080",
+      "id": "GUD010",
+      "severity": "WARN",
+      "field": "unit_of_use_di",
+      "message": "device_count is 5 but unit_of_use_di is empty"
+    },
+    {
+      "di": "09520000000080",
+      "id": "GUD014",
+      "severity": "WARN",
+      "field": "pi_lot",
+      "message": "no production identifier on the label; check this is intended"
+    },
+    {
+      "di": "09520000000097",
+      "id": "GUD012",
+      "severity": "ERROR",
+      "field": "premarket_number",
+      "message": "value 'K12345' does not match K/P/DEN/H/BK/BP/BN + 6 digits"
+    },
+    {
+      "di": "09520000000103",
+      "id": "GUD013",
+      "severity": "ERROR",
+      "field": "pi_donation_id",
+      "message": "hctp = Y but pi_donation_id = N"
+    },
+    {
+      "di": "09520000000110",
+      "id": "GUD015",
+      "severity": "ERROR",
+      "field": "dm_di",
+      "message": "dm_di must be set and differ from primary_di when dm_di_different = Y"
+    },
+    {
+      "di": "09520000000134",
+      "id": "GUD004",
+      "severity": "ERROR",
+      "field": "mri_status",
+      "message": "value 'MRI ok' is not in the allowed list"
+    },
+    {
+      "di": "19520000000025",
+      "id": "PKG002",
+      "severity": "ERROR",
+      "field": "contains_di",
+      "message": "contains_di '09520000000998' is neither a primary DI nor a package DI"
+    },
+    {
+      "di": "19520000000049",
+      "id": "PKG003",
+      "severity": "ERROR",
+      "field": "quantity",
+      "message": "quantity '1' is not an integer >= 2"
+    },
+    {
+      "di": "19520000000056",
+      "id": "PKG004",
+      "severity": "ERROR",
+      "field": "contains_di",
+      "message": "loop: 19520000000056 -> 19520000000063 -> 19520000000056"
+    },
+    {
+      "di": "19520000000070",
+      "id": "PKG005",
+      "severity": "ERROR",
+      "field": "package_di",
+      "message": "duplicate package_di; first seen in data row 7"
+    }
+  ],
+  "summary": {
+    "ERROR": 14,
+    "WARN": 2
+  }
+}

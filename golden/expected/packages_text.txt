@@ -1,0 +1,17 @@
+GUDID package check: 10 records, 4 ERROR, 0 WARN
+19520000000025: PKG002 ERROR contains_di: contains_di '09520000000998' is neither a primary DI nor a package DI
+19520000000049: PKG003 ERROR quantity: quantity '1' is not an integer >= 2
+19520000000056: PKG004 ERROR contains_di: loop: 19520000000056 -> 19520000000063 -> 19520000000056
+19520000000070: PKG005 ERROR package_di: duplicate package_di; first seen in data row 7
+Package tree 09520000000011
+  19520000000018  Box  x10  (10 units)
+    29520000000015  Case  x4  (40 units)
+Package tree 09520000000066
+  19520000000049  Box  x1  (1 units)
+Package tree 09520000000073
+  19520000000070  Box  x5  (5 units)
+  19520000000070  Box  x5  (5 units)
+Package tree A9999DEMO0000001
+  A9999DEMO0000002  Box  x6  (6 units)
+Package tree A999DEMO10011
+  A999DEMO10013  Box  x12  (12 units)

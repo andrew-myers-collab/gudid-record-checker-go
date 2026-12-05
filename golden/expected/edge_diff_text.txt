@@ -1,0 +1,39 @@
+GUDID record diff: 11 records, 0 ERROR, 12 WARN
+09520000000011: DIF001 INFO contact_email: changed 'labeling@example.com' -> 'no-at-sign'
+09520000000011: DIF001 INFO publish_date: changed '2026-12-01' -> '2026-11-30'
+09520000000011: DIF002 WARN brand_name: 'DEMO Probe' -> 'DEMO Edge 001'; change may need a new DI; check the current GUDID guidance
+09520000000042: DIF001 INFO distribution_end_date: changed '' -> '2027-01-01'
+09520000000042: DIF001 INFO pi_donation_id: changed 'N' -> 'Y'
+09520000000042: DIF001 INFO sterilization_method: changed '' -> 'Radiation'
+09520000000042: DIF002 WARN brand_name: 'DEMO XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' -> 'DEMO Edge 005'; change may need a new DI; check the current GUDID guidance
+09520000000059: DIF001 INFO distribution_status: changed 'Not in Commercial Distribution' -> 'In Commercial Distribution'
+09520000000059: DIF001 INFO premarket_number: changed '' -> 'P12345X'
+09520000000059: DIF002 WARN brand_name: 'DEMO Device 006' -> 'DEMO Café "Ultra", size M'; change may need a new DI; check the current GUDID guidance
+09520000000059: DIF002 WARN version_model: 'DM-600' -> "it's"; change may need a new DI; check the current GUDID guidance
+09520000000066: DIF001 INFO rx: changed 'N' -> 'Y'
+09520000000066: DIF001 INFO unit_of_use_di: changed '' -> '09520000000060'
+09520000000066: DIF002 WARN brand_name: 'DEMO Device 007' -> 'DEMO Edge 007'; change may need a new DI; check the current GUDID guidance
+09520000000066: DIF002 WARN device_count: '1' -> '3'; change may need a new DI; check the current GUDID guidance
+09520000000073: DIF001 INFO catalog_number: changed 'DM-800-C' -> 'DM-1100-C'
+09520000000073: DIF001 INFO device_description: changed 'Synthetic demonstration device 008' -> 'Synthetic demonstration device 011'
+09520000000073: DIF001 INFO sterilize_before_use: changed 'Y' -> 'N'
+09520000000073: DIF002 WARN brand_name: 'DEMO Device 008' -> 'DEMO Edge 011'; change may need a new DI; check the current GUDID guidance
+09520000000073: DIF002 WARN issuing_agency: 'GS1' -> 'UDI-X'; change may need a new DI; check the current GUDID guidance
+09520000000073: DIF002 WARN labeler_duns: '000000008' -> '000000011'; change may need a new DI; check the current GUDID guidance
+09520000000073: DIF002 WARN version_model: 'DM-800' -> 'DM-1100'; change may need a new DI; check the current GUDID guidance
+A999DEMO10011: DIF001 INFO hibcc_label_form: changed '+A999DEMO10011P' -> '+A999DEMO10011Z'
+A999DEMO10011: DIF001 INFO sterilization_method: changed 'Moist Heat or Steam' -> ''
+A999DEMO10011: DIF001 INFO sterilize_before_use: changed 'Y' -> 'N'
+A999DEMO10011: DIF002 WARN brand_name: 'DEMO Tray' -> ''; change may need a new DI; check the current GUDID guidance
+A999DEMO10011: DIF002 WARN sterile_packaged: 'N' -> 'Y'; change may need a new DI; check the current GUDID guidance
+Added DI: 09520000000028
+Added DI: 09520000000035
+Added DI: A9999DEMO000001
+Added DI: ABCDE
+Removed DI: 09520000000036
+Removed DI: 09520000000080
+Removed DI: 09520000000097
+Removed DI: 09520000000103
+Removed DI: 09520000000110
+Removed DI: 09520000000134
+Removed DI: A9999DEMO0000001

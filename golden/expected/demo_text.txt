@@ -1,0 +1,25 @@
+GUDID record check: 14 records, 14 ERROR, 2 WARN
+09520000000011: GUD016 ERROR primary_di: duplicate primary_di; first seen in data row 1
+09520000000036: GUD002 ERROR primary_di: GS1 check digit is 6, expected 5
+09520000000042: GUD003 ERROR brand_name: length 81 is over the limit of 80
+09520000000059: GUD006 ERROR distribution_end_date: end date is required when Not in Commercial Distribution
+09520000000066: GUD007 ERROR rx: rx and otc are both N; at least one must be Y
+09520000000073: GUD008 ERROR sterilization_method: method is required when sterilize_before_use = Y
+09520000000080: GUD010 WARN unit_of_use_di: device_count is 5 but unit_of_use_di is empty
+09520000000080: GUD014 WARN pi_lot: no production identifier on the label; check this is intended
+09520000000097: GUD012 ERROR premarket_number: value 'K12345' does not match K/P/DEN/H/BK/BP/BN + 6 digits
+09520000000103: GUD013 ERROR pi_donation_id: hctp = Y but pi_donation_id = N
+09520000000110: GUD015 ERROR dm_di: dm_di must be set and differ from primary_di when dm_di_different = Y
+09520000000134: GUD004 ERROR mri_status: value 'MRI ok' is not in the allowed list
+19520000000025: PKG002 ERROR contains_di: contains_di '09520000000998' is neither a primary DI nor a package DI
+19520000000049: PKG003 ERROR quantity: quantity '1' is not an integer >= 2
+19520000000056: PKG004 ERROR contains_di: loop: 19520000000056 -> 19520000000063 -> 19520000000056
+19520000000070: PKG005 ERROR package_di: duplicate package_di; first seen in data row 7
+
+Package tree 09520000000011
+  19520000000018  Box  x10  (10 units)
+    29520000000015  Case  x4  (40 units)
+
+GUDID record diff: 14 records, 0 ERROR, 1 WARN
+09520000000011: DIF002 WARN brand_name: 'DEMO Probe' -> 'DEMO Probe Plus'; change may need a new DI; check the current GUDID guidance
+A999DEMO10011: DIF001 INFO catalog_number: changed 'DM-200-C' -> 'DM-200-C2'

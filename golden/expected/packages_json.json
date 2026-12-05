@@ -1,0 +1,37 @@
+{
+  "records": 10,
+  "findings": [
+    {
+      "di": "19520000000025",
+      "id": "PKG002",
+      "severity": "ERROR",
+      "field": "contains_di",
+      "message": "contains_di '09520000000998' is neither a primary DI nor a package DI"
+    },
+    {
+      "di": "19520000000049",
+      "id": "PKG003",
+      "severity": "ERROR",
+      "field": "quantity",
+      "message": "quantity '1' is not an integer >= 2"
+    },
+    {
+      "di": "19520000000056",
+      "id": "PKG004",
+      "severity": "ERROR",
+      "field": "contains_di",
+      "message": "loop: 19520000000056 -> 19520000000063 -> 19520000000056"
+    },
+    {
+      "di": "19520000000070",
+      "id": "PKG005",
+      "severity": "ERROR",
+      "field": "package_di",
+      "message": "duplicate package_di; first seen in data row 7"
+    }
+  ],
+  "summary": {
+    "ERROR": 4,
+    "WARN": 0
+  }
+}
