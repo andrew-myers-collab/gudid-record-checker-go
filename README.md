@@ -1,5 +1,7 @@
 # gudid-record-checker-go
 
+[![ci](https://github.com/andrew-myers-collab/gudid-record-checker-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gudid-record-checker-go/actions/workflows/ci.yml)
+
 A Go port of `gudid-record-checker` (Python). Same rules, same rule IDs, same messages, same exit codes,
 and the same reports on the same synthetic data, so a reader can compare the two implementations.
 
